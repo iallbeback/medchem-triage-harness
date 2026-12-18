@@ -1,0 +1,14 @@
+# Секреты и переменные окружения
+.env
+.env.*
+
+# Логи сырых HTTP-запросов
+agent_logs/
+
+# Кэш Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
