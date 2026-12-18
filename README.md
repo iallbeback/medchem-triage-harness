@@ -1,6 +1,6 @@
 # MedChem-Triage Scientific Harness (Multi-MCP + Skills + Guardrails)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/medchem-triage-harness/blob/main/medchem_harness_hw.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iallbeback/medchem-triage-harness/blob/main/medchem_harness_hw.ipynb)
 
 Мини-исследование архитектуры научного агентского харнесса для скрининга лекарственноподобности молекул (ADMET-триаж, структурные алерты PAINS/BRENK и молекулярная идентификация) на стеке **LangChain 1.7 + FastMCP (stdio) + RDKit + Skills (`SKILL.md`)**.
 
